@@ -1,4 +1,4 @@
-package in.nijatva.clock.ui
+package `in`.nijatva.clock.ui
 
 import android.content.Context
 import androidx.compose.foundation.layout.Arrangement
@@ -26,9 +26,9 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
-import in.nijatva.clock.R
-import in.nijatva.clock.data.Alarm
-import in.nijatva.clock.data.Alarms
+import `in`.nijatva.clock.R
+import `in`.nijatva.clock.data.Alarm
+import `in`.nijatva.clock.data.Alarms
 
 @Composable
 fun AlarmScreen() {
