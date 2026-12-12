@@ -1,4 +1,4 @@
-package in.nijatva.clock.data
+package `in`.nijatva.clock.data
 
 import android.app.AlarmManager
 import android.app.PendingIntent
