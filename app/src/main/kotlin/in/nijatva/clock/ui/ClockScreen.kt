@@ -1,4 +1,4 @@
-package in.nijatva.clock.ui
+package `in`.nijatva.clock.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -27,7 +27,7 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
-import in.nijatva.clock.R
+import `in`.nijatva.clock.R
 
 private data class Zone(val city: String, val id: String)
 
