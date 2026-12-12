@@ -1,4 +1,4 @@
-package in.nijatva.clock
+package `in`.nijatva.clock
 
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -7,7 +7,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import androidx.core.app.NotificationCompat
-import in.nijatva.clock.data.Alarms
+import `in`.nijatva.clock.data.Alarms
 
 /**
  * Fires the notification an alarm clock shows. A full-screen alarm UI and a ringtone come next;
