@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's own words. Design strings (nj_*) live in values/nj_strings.xml and are
+     copied from nijatva-design — never edit them here. -->
+<resources>
+    <string name="app_name">Nijatva Clock</string>
+    <string name="tagline">Local only. No account, no cloud, no tracking.</string>
+
+    <!-- The privacy banner. It states this app's own permission truth; a banner that lies
+         is worse than no banner (SECURITY-POLICY.md 2.4). -->
+    <string name="privacy_title">Private by design</string>
+    <string name="privacy_note">Everything stays on this device.</string>
+    <string name="privacy_saf_state">Storage: %1$s</string>
+    <string name="privacy_internet_held">Network: %1$s</string>
+    <string name="privacy_saf_off">not requested yet</string>
+    <string name="privacy_saf_on">folder granted by you</string>
+    <string name="privacy_internet_no">no INTERNET permission</string>
+    <string name="privacy_internet_yes">INTERNET held — this app talks to the network</string>
+    <string name="tab_clock">Clock</string>
+    <string name="tab_alarm">Alarm</string>
+    <string name="tab_timer">Timer</string>
+    <string name="tab_stopwatch">Stopwatch</string>
+    <string name="world_clock">World clock</string>
+    <string name="local_time">Local time</string>
+    <string name="add_alarm">Add alarm</string>
+    <string name="no_alarms">No alarms yet. An alarm that survives a reboot.</string>
+    <string name="delete">Delete</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Reset</string>
+    <string name="lap">Lap</string>
+    <string name="clear">Clear</string>
+    <string name="hour">Hour</string>
+    <string name="minute">Minute</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="alarm_fires">Alarm</string>
+    <string name="snooze">Snooze 9 min</string>
+    <string name="stop">Stop</string>
+    <string name="repeat">Repeat</string>
+    <string name="once">Once</string>
+    <string name="every_day">Every day</string>
+    <string name="alarm_notification_channel">Alarms</string>
+</resources>
