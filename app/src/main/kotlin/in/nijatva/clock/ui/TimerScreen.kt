@@ -1,4 +1,4 @@
-package in.nijatva.clock.ui
+package `in`.nijatva.clock.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -23,7 +23,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
-import in.nijatva.clock.R
+import `in`.nijatva.clock.R
 
 private val presets = listOf(1, 5, 10, 25)
 
