@@ -1,4 +1,4 @@
-package in.nijatva.clock
+package `in`.nijatva.clock
 
 import android.app.KeyguardManager
 import android.content.Context
@@ -29,9 +29,9 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import in.nijatva.clock.data.Alarm
-import in.nijatva.clock.data.Alarms
-import in.nijatva.clock.ui.NijatvaTheme
+import `in`.nijatva.clock.data.Alarm
+import `in`.nijatva.clock.data.Alarms
+import `in`.nijatva.clock.ui.NijatvaTheme
 
 /**
  * What the user sees when an alarm fires: the time, the label, Snooze and Stop.
