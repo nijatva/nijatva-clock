@@ -1,6 +1,6 @@
-package in.nijatva.clock
+package `in`.nijatva.clock
 
-import in.nijatva.clock.data.Alarm
+import `in`.nijatva.clock.data.Alarm
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
