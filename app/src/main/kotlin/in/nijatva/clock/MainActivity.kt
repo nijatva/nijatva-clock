@@ -1,4 +1,4 @@
-package in.nijatva.clock
+package `in`.nijatva.clock
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -18,11 +18,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import in.nijatva.clock.ui.AlarmScreen
-import in.nijatva.clock.ui.ClockScreen
-import in.nijatva.clock.ui.NijatvaTheme
-import in.nijatva.clock.ui.StopwatchScreen
-import in.nijatva.clock.ui.TimerScreen
+import `in`.nijatva.clock.ui.AlarmScreen
+import `in`.nijatva.clock.ui.ClockScreen
+import `in`.nijatva.clock.ui.NijatvaTheme
+import `in`.nijatva.clock.ui.StopwatchScreen
+import `in`.nijatva.clock.ui.TimerScreen
 
 class MainActivity : ComponentActivity() {
 
