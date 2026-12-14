@@ -1,0 +1,9 @@
+
+
+# Signing material. Never in a repository, not even a private one: anyone holding this file can
+# sign an APK that Android will accept as an update to your installed apps.
+*.keystore
+*.jks
+nijatva-release.keystore
+keystore.properties
+local.properties
